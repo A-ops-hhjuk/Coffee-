@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="stylesheet" href="Owl-Files/owl.carousel.min.css">
+    <link rel="stylesheet" href="Owl-Files/owl.theme.default.min.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+   <header id="header">
+    <a href="" class="logo"><img src="img/logo.jpg" alt=""></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#products">Products</a>
+      <a href="#review">Review</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    
+    <div class="icon">
+      <div>
+          <i class="fa-solid fa-magnifying-glass" id="search"></i>
+          <input type="search" class="search" placeholder="Search" id="input">
+      </div>
+      <div>
+        <i class="fa-solid fa-cart-shopping" id="show"></i>
+        <div class="cart" id="cart">
+          <div class="prodct">
+            <div class="left-cart">
+              <img src="img/cart1.PNG" alt=""> 
+            <div><h5>Cart Item 01</h5>
+              <p>$15.99/</p>
+            </div>
+            </div>
+            <i class="fa-solid fa-xmark" onclick="remove()"></i>
+          </div>
+          <div class="prodct">
+            <div class="left-cart">
+              <img src="img/cart2.PNG" alt=""> 
+            <div><h5>Cart Item 02</h5>
+              <p>$15.99/</p>
+            </div>
+            </div>
+            <i class="fa-solid fa-xmark" onclick="remove()"></i>
+          </div>
+          <div class="prodct">
+            <div class="left-cart">
+              <img src="img/cart3.PNG" alt=""> 
+            <div><h5>Cart Item 03</h5>
+              <p>$15.99/</p>
+            </div>
+            </div>
+            <i class="fa-solid fa-xmark" onclick="remove()"></i>
+          </div>
+          <div class="prodct">
+            <div class="left-cart">
+              <img src="img/cart4.PNG" alt=""> 
+            <div><h5>Cart Item 04</h5>
+              <p>$15.99/</p>
+            </div>
+            </div>
+            <i class="fa-solid fa-xmark" onclick="remove()"></i>
+          </div>
+          <button class="checkout">Checkout Now</button>
+        </div>
+      </div>
+      <i class="fa-solid fa-bars bars"></i>
+    </div>
+   </header>
+  <div class="barss" id="barss">
+        <a href="#home" class="bar-home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#products">Products</a>
+      <a href="#review">Review</a>
+      <a href="#contact">Contact</a>
+      <div class="close"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+   <section class="home zoglid" id="home">
+     <div class="coffee-promo">
+      <h1>FRESH COFFEE IN THE MORNING</h1>
+     <P>Coffee is not just a drink it is a moment of calm that steals you away from the noise of the world, refreshing your senses.</P>
+     <button><a href="">Get It Now</a></button>
+     </div>
+   </section>
+
+
+
+   <section class="about zoglid" id="about">
+   <h1><span style="color: #cfa168;">ABOUT</span> US</h1>
+   <div class="main">
+    
+     <img class="left" src="img/andrew-neel-Zgq3cqztoLI-unsplash.jpg" alt="">
+    
+    <nav class="right">
+    <div class="content">
+       <h2>What Makes Our Special?</h2>
+     <p class="mid-p">Every detail is designed with care to provide you with an exceptional experience. We combine modern design, advanced technology, and a deep understanding of our users’ needs to deliver something unique — something made just for you.</p>
+     <p style="margin-bottom: 25px;">We stand out through our commitment to quality, creativity, and customer satisfaction. Every detail is crafted to offer you a unique and exceptional experience.</p>
+     <div><a href="">Learn More</a></div>
+    </div>
+    </nav>
+   </div>
+   </section>
+
+
+   <section class="menu zoglid" id="menu">
+    <h1>OUR <span style="color: #cfa168;">MENU</span></h1>
+    <div class="container">
+      <div class="card">
+        <img src="img/ameed.PNG" alt="">
+        <h2 class="title">Al-Ameed Coffee</h2>
+        <div><h2 style="font-weight: lighter;">$15.99</h2> <del>$20.99</del></div>
+        <a href="">Add To Cart</a>
+      </div>
+
+       <div class="card">
+        <img src="img/ammer.PNG" alt="">
+        <h2 class="title">Al-Macdania Coffee</h2>
+        <div><h2 style="font-weight: lighter;">$12.99</h2> <del>$15.99</del></div>
+        <a href="">Add To Cart</a>
+      </div>
+       <div class="card">
+        <img src="img/najar.PNG" alt="">
+        <h2 class="title">Al-Najjar Coffee</h2>
+        <div><h2 style="font-weight: lighter;">$9.99</h2> <del>$13.99</del></div>
+        <a href="">Add To Cart</a>
+      </div>
+
+       <div class="card">
+        <img src="img/oskar.PNG" alt="">
+        <h2 class="title">Oskar Coffee</h2>
+        <div><h2 style="font-weight: lighter;">$16.99</h2> <del>$18.99</del></div>
+        <a href="">Add To Cart</a>
+      </div>
+
+       <div class="card">
+        <img src="img/apk.PNG" alt="">
+        <h2 class="title">Apak Coffee</h2>
+        <div><h2 style="font-weight: lighter;">$8.99</h2> <del>$11.99</del></div>
+        <a href="">Add To Cart</a>
+      </div>
+
+       <div class="card">
+        <img src="img/fath.PNG" alt="">
+        <h2 class="title">Fateh Sada Coffee</h2>
+        <div><h2 style="font-weight: lighter;">$14.99</h2> <del>$15.99</del></div>
+        <a href="">Add To Cart</a>
+      </div>
+    </div>
+   </section>
+
+
+   <section class="products zoglid" id="products">
+    <h1>LATEST <span style="color: #d38d38;">PRODUCTS</span></h1>
+
+    <div class="owl-carousel">
+      <div class="card">
+        <div class="head"><div><i class="fa-solid fa-cart-shopping"></i></div> <div><i class="fa-solid fa-heart"></i></div> <div><i class="fa-solid fa-eye"></i></div></div>
+        <img class="prod-img" src="img/prod1.PNG" alt="">
+        <h2 class="title">Fresh Coffee</h2>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <div class="price"><h3 style="font-weight: lighter;">$13.99</h3> <del>$15.99</del></div>
+      </div>
+
+       <div class="card">
+        <div class="head"><div><i class="fa-solid fa-cart-shopping"></i></div> <div><i class="fa-solid fa-heart"></i></div> <div><i class="fa-solid fa-eye"></i></div></div>
+        <img class="prod-img" src="img/prod2.PNG" alt="">
+        <h2 class="title">Fresh Coffee</h2>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <div class="price"><h3 style="font-weight: lighter;">$13.99</h3> <del>$15.99</del></div>
+      </div>
+
+       <div class="card">
+        <div class="head"><div><i class="fa-solid fa-cart-shopping"></i></div> <div><i class="fa-solid fa-heart"></i></div> <div><i class="fa-solid fa-eye"></i></div></div>
+        <img class="prod-img" src="img/prod3.PNG" alt="">
+        <h2 class="title">Fresh Coffee</h2>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <div class="price"><h3 style="font-weight: lighter;">$13.99</h3> <del>$15.99</del></div>
+      </div>
+
+      <div class="card">
+        <div class="head"><div><i class="fa-solid fa-cart-shopping"></i></div> <div><i class="fa-solid fa-heart"></i></div> <div><i class="fa-solid fa-eye"></i></div></div>
+        <img class="prod-img" src="img/prod1.PNG" alt="">
+        <h2 class="title">Fresh Coffee</h2>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <div class="price"><h3 style="font-weight: lighter;">$13.99</h3> <del>$15.99</del></div>
+      </div>
+    </div>
+
+   </section>
+
+
+   <section class="review zoglid" id="review">
+     <h1>CUSTOMER'S <span style="color: #d38d38;">REVIEW</span></h1>
+     <div class="container">
+      <div class="card">
+        <img src="img/prof1.PNG" alt="">
+        <h4>Abdullah Salem</h4>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit sit illo eveniet dolorum, aut provident in voluptatum reprehenderit itaque odio facilis obcaecati architecto, quisquam libero. Illo minus eum dolorum eveniet.</p>
+      </div>
+      <div class="card">
+        <img src="img/prof2.jpg" alt="">
+        <h4>Ahmad Swalmeen</h4>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit sit illo eveniet dolorum, aut provident in voluptatum reprehenderit itaque odio facilis obcaecati architecto, quisquam libero. Illo minus eum dolorum eveniet.</p>
+      </div>
+      <div class="card">
+        <img src="img/frof1.jpg" alt="">
+        <h4>Sara Hamdan</h4>
+        <div class="rate"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star-half"></i></div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit sit illo eveniet dolorum, aut provident in voluptatum reprehenderit itaque odio facilis obcaecati architecto, quisquam libero. Illo minus eum dolorum eveniet.</p>
+      </div>
+     </div>
+   </section>
+
+
+   <section class="contact zoglid" id="contact">
+    <h1><span style="color: #d38d38;">CONTACT</span> ME</h1>
+    <div class="container">
+      <iframe class="left"
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3398.0439369305544!2d36.083259975584166!3d32.07140441818352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151b6f783e1b9a9d%3A0xd7ac7a6f6c18bfc8!2z2KfZhNis2KfZhdi52Kkg2KfZhNi52KjZitmE2Kkg2YXYr9mK2YjYqQ!5e0!3m2!1sar!2sjo!4v1728258600000!5m2!1sar!2sjo" 
+  width="100%" 
+  height="386" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+<nav class="right">
+<form action="post">
+  <h2>GET IN TOUTCH</h2>
+ <div class="inputs">
+  <div><i class="fa-solid fa-user"></i> <input type="text" placeholder="name"></div>
+  <div><i class="fa-solid fa-envelope"></i> <input type="text" placeholder="email"></div>
+  <div><i class="fa-solid fa-phone"></i> <input type="text" placeholder="number"></div>
+ </div>
+ 
+ <div style="margin-inline: auto; width: fit-content;"><a href="">Content Now</a></div>
+</form>
+</nav>
+    </div>
+   </section>
+
+   <footer id="foot">
+        <nav class="social"><div><i class="fa-brands fa-facebook"></i></div><div><i class="fa-brands fa-twitter"></i></div><div><i class="fa-brands fa-instagram"></i></div><div><i class="fa-brands fa-linkedin"></i></div><div><i class="fa-brands fa-snapchat"></i></div></nav>
+        <ul class="links">
+          <a href="#home"><li>Home</li></a>
+          <a href="#about"><li>About</li></a>
+          <a href="#menu"><li>Menu</li></a>
+          <a href="#products"><li>Products</li></a>
+          <a href="#review"><li>Review</li></a>
+          <a href="#contact"><li>Contact</li></a>
+          <a href="#foot"><li>Blogs</li></a>
+        </ul>
+        <p style="opacity: .8;">Created By <span style="color: #dfab6c;">Abdullah Khlaileh</span> | All Rights Reserved</p>
+   </footer>
+
+
+
+   <script src="Owl-Files/jquery.min.js"></script>
+   <script src="Owl-Files/owl.carousel.min.js"></script>
+   <script>
+    $('.owl-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:true,
+     responsive:{
+        0:{
+            items:1
+        },
+        650:{
+            items:2
+        },
+        900:{
+            items:3
+        }
+    }
+  
+})
+   </script>
+
+   <script>
+   /* function show(){
+     const showe = document.getElementById("cart");
+     if(showe.style.display==="none"){
+       showe.style.display="block";
+     }else{
+      showe.style.display="none";
+     }
+    }
+     */
+
+    /*
+    function remove(){
+      document.getElementById('cart').style.right='-280px';
+    }
+      */
+
+      // Show the cart //
+     
+        const btn = document.getElementById("show");
+    const cart = document.getElementById("cart");
+  
+    btn.addEventListener('click',function(){
+    if(cart.style.right==='-280px'){
+      cart.style.right='0';
+    }else{
+      cart.style.right='-280px';
+    }
+    });
+    
+     // إغلاق السايد بار عند الضغط خارجها
+document.addEventListener('click', function(e){
+  // إذا ما كان الضغط داخل الزر أو السايد بار، أغلق
+  if (!cart.contains(e.target) && !btn.contains(e.target)) {
+    cart.style.right = '-280px';
+  }
+});
+  
+
+    const input = document.getElementById("input");
+    const search = document.getElementById("search");
+
+    search.addEventListener("click",function(){
+      if(input.style.display==='none'){
+        input.style.display='block';
+      }else{
+        input.style.display='none';
+      }
+    });
+
+
+          document.addEventListener('click', function(e){
+  // إذا ما كان الضغط داخل الزر أو السيرش 
+  if (!input.contains(e.target) && !search.contains(e.target)) {
+    input.style.display = 'none';
+  }
+});
+
+
+
+
+   // Remove any where //
+
+
+
+
+
+
+
+    // Scroll the header //
+
+    const header = document.getElementById('header');
+
+    window.addEventListener("scroll",function(){
+      if(window.scrollY > 20){
+       header.style.backgroundColor='black';
+      }else{
+        header.style.backgroundColor='none';
+      }
+    });    
+
+    const bar = document.querySelector(".bars");
+  const bars = document.getElementById("barss");
+  const body = document.querySelector("body");
+  const closes = document.querySelector(".close");
+ bar.addEventListener("click", () =>{
+  body.classList.add("bars-mode");
+ });
+
+ closes.addEventListener("click",()=>{
+    body.classList.remove("bars-mode");
+ });
+
+
+   document.addEventListener('click', function(e){
+  // إذا ما كان الضغط داخل الزر أو السيرش 
+  if (!bars.contains(e.target) && !bar.contains(e.target)) {
+    body.classList.remove("bars-mode");
+  }
+});
+
+   </script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+*{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            color: white;
+            font-family: sans-serif;
+        }
+        html{
+          scroll-behavior: smooth;
+        }
+        :root{
+          --brawn:#d3ad7f;
+          --brawnq:#c4883e;
+        }
+        a{
+          text-decoration: none;
+          font-family:'roboto';
+        }
+        ul{
+          list-style: none;
+        }
+        button{
+          border: none;
+        }
+       body{
+        background-color: black;
+       }
+        header{
+          width: 100%;
+          position: fixed;
+          top: 0;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding-top: 4px;
+          padding-inline: 4%;
+          border-bottom: 1px solid white;
+          z-index: 999;
+          background-color: black;
+        }
+
+        .zoglid{
+          padding-inline: 6%;
+          padding-block: 50px;
+        }
+
+      .logo img{
+        width: 125px;
+        height: 100px;  
+          
+      }
+      header nav{
+        display: flex;
+        gap: 16px;
+      }
+      header nav a:hover{
+          color: #d3ad7f;
+          text-decoration: underline;
+          text-underline-offset: 5px;
+          transition: .6s;
+        }
+      .icon{
+        width: 125px;
+        display: flex;
+        justify-content: center;
+        gap: 11px;
+        font-size: 22px;
+      }
+      .icon i{
+        cursor: pointer;
+      }
+      .icon i:hover{
+        color: var(--brawn);
+      }
+      .bars{
+        display: none;
+      }
+    .home{
+      height: 100vh;
+      background: url(img/coffee.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      padding-top: 230px;
+      width: 100%;
+    }
+    
+    .coffee-promo{
+      width: 500px;
+      height: 100%;
+    }
+    .coffee-promo h1{
+      font-size: 2.6rem;
+      
+    }
+    .coffee-promo p{
+      margin-block: 15px 20px;
+      line-height: 25px;
+      opacity: .55;
+    }
+  
+    .coffee-promo button{
+      padding: 8px 25px;
+      background-color: #d38320;
+      cursor: pointer;
+      border-radius: 3px;
+      font-size: 16px;
+      transition: .4s;
+    }
+    .coffee-promo button:hover{
+    opacity: .9;
+    transform: translateY(-2px);    
+    }
+    .search{
+      position: absolute;
+      top: 85px;
+      right: 7%;
+      width: 270px;
+      padding: 6px;
+      padding-left: 15px;
+      font-size: 17px;
+      color: black;
+      border: none;
+      box-shadow: 1px 1px 10px rgb(255, 166, 1);
+      outline: none;
+      border-radius: 3px;
+      display: none;
+    }
+    .cart{
+      position: fixed;
+      right: -280px;
+      top: 109px;
+      padding: 12px;
+      width: 280px;
+      height: 78vh;
+      background-color: white;
+      z-index: 1000;
+      transition: 1s;
+    }
+   
+    .prodct{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-bottom: 6px;
+    }
+    .left-cart{
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .cart h5{
+      color: black;
+    }
+    .cart img{
+      width: 65px;
+      height: 70px;
+    }
+    .cart p{
+      color: var(--brawnq);
+      font-size: 14px;
+    }
+    .cart i{
+      color: black;
+      font-size: 16px;
+    }
+    .checkout{
+      background-color: var(--brawnq);
+      width: 100%;
+      font-size: 15px;
+      padding: 8px;
+      margin-top: 8px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: .4s;
+    }
+    .checkout:hover{
+      opacity: .9;
+      transform: translateY(-2px);
+    }
+
+    .barss{
+      position: fixed;
+      background-color: var(--brawnq);
+      width: 250px;
+      z-index: 1000;
+      height: 100%;
+      right: -250px;
+      padding-block:50px;
+      padding-left: 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      transition: .5s;
+    }
+    .barss a{
+      opacity: .9;
+      padding-block: 3px;
+    }
+    .barss a:hover{
+       text-decoration: underline;
+     text-decoration-thickness:2px ;
+     text-underline-offset: 8px;
+     opacity: 1;
+    }
+    .barss .bar-home{
+     text-decoration: underline;
+     text-decoration-thickness:2px ;
+     text-underline-offset: 8px;
+     opacity: 1;
+     
+    }
+    .close{
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      cursor: pointer;
+     
+    }
+    .close:hover i{
+      color: rgb(34, 34, 34);
+    }
+    .bars-mode .barss{
+      right: 0;
+    }
+    .bars-mode .bars{
+      transition: .5s;
+      transform: rotate(90deg);
+    }
+  

@@ -1,0 +1,118 @@
+.products{
+   
+}
+
+.products h1{
+    text-align: center;
+    margin-block: 80px 40px;
+}
+
+.products .card{
+    padding: 25px 20px;
+    border: 1px solid rgba(238, 217, 189, 0.432);
+    text-align: center;
+    box-shadow: 1px 1px 10px burlywood;
+   border-radius: 4px;
+}
+.prod-img{
+    width: 170px !important;
+    margin-inline: auto;
+    height: 230px;
+    margin-block:22px 25px;
+    box-shadow: 1px 1px 10px rgba(222, 184, 135, 0.486);
+    border-radius: 4px;
+}
+.products .rate{
+  margin-block: 15px;
+}
+.products .title{
+    font-size: 1.42rem;
+}
+.products .price{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 5px;
+
+}
+.products .rate{
+    cursor: pointer;
+    width: fit-content;
+    margin-inline: auto;
+}
+.products .rate i{
+    color: rgb(236, 236, 85);
+    transition: .3s;
+}
+.products .rate:hover i{
+color: rgb(255, 255, 0);
+}
+.products .price del{
+    padding-top: 2px;
+    opacity: .7;
+    font-size: 14px;
+}
+.products .card .head{
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+.products .head div{
+    padding: 9px;
+    border: 1px solid rgb(78, 78, 78);
+    box-shadow: 1px 1px 5px rgba(192, 192, 192, 0.082);
+    cursor: pointer;
+    transition: .3s;
+}
+.products .head div:hover{
+    background-color: white;
+}
+.products .head div:hover i{
+    color: var(--brawnq);
+}
+
+.review .container{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    row-gap: 29px;
+    flex-wrap: wrap;
+}
+.review h1{
+    text-align: center;
+    margin-block: 80px 40px;
+}
+.review .container .card{
+ text-align: center;
+ padding: 24px;
+ width: 370px;
+ box-shadow: 1px 1px 10px burlywood;
+border-radius: 5px;
+}
+.review .card img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+   border: 2px solid var(--brawnq);
+}
+.review .card h4{
+    margin-block: 10px;
+    font-size: 1.2rem;
+}
+.review .card p{
+    line-height: 24px;
+    margin-top: 11px;
+    opacity: .7;
+}
+.review .rate{
+    cursor: pointer;
+    width: fit-content;
+    margin-inline: auto;
+    transition: .3s;
+}
+.review .rate:hover i{
+    color: rgb(255, 255, 0);
+}
+.review .rate i{
+    color: rgb(236, 236, 85);
+}

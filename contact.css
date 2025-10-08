@@ -1,0 +1,117 @@
+.contact{
+ padding-inline: 10%;
+}
+.contact .container{
+    display: flex;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 1px 1px 10px rgba(255, 255, 255, 0.815);
+}
+.contact h1{
+    text-align: center;
+    margin-block: 80px 40px;
+}
+.contact .left{
+    width: 50%;
+}
+.contact .right{
+    width: 50%;
+    padding: 20px 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(10, 14, 17);
+}
+.contact .right h2{
+    text-align: center;
+    font-size: 1.8rem;
+}
+.contact .right .inputs{
+margin-block: 21px 29px;
+}
+.contact .inputs div{
+    padding:9px 10px ;
+    border: 1px solid rgb(107, 107, 107);
+    margin-bottom:10px ;
+}
+.contact input{
+    background: none;
+    border: none;
+    outline: none;
+    padding: 6px 8px;
+    font-size: 15px;
+}
+.contact .right a{
+    padding: 7px 32px;
+    background-color: var(--brawnq);
+    transition: .3s;
+}
+.contact .right a:hover{
+    background-color: var(--brawn);
+}
+
+.owl-next{
+    position: absolute;
+    right: -20px;
+    top: 200px;
+    transform: scale(3);
+}
+ .owl-next span{
+    color: #ac5e00;
+ }
+ 
+ .owl-prev{
+    position: absolute;
+    left: -20px;
+    top: 200px;
+    transform: scale(3);
+}
+.owl-prev span{
+    color: #ac5e00;
+}
+
+footer{
+    background-color: rgb(10, 14, 17);
+    text-align: center;
+    padding:25px;
+    padding-bottom: 32px;
+
+}
+
+.social{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.social div{
+    padding: 8px;
+    border-radius: 50%;
+    background-color: #e09f50;
+    cursor: pointer;
+    transition: .3s;
+}
+.social div:hover{
+    background-color: #cf7c16;
+}
+.social div:hover i{
+    transition: .9s;
+    transform: rotate(360deg);
+}
+footer .links{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 6px;
+margin-block: 30px;
+}
+.links li{
+    padding: 6px 21px;
+    border: 1px solid rgba(192, 192, 192, 0.411);
+    background-color: black;
+}
+.links li:hover{
+    transition: .3s;
+    background-color: var(--brawnq);
+}
