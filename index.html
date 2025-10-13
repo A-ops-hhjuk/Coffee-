@@ -291,7 +291,15 @@
   
 })
    </script>
+<script>
+  const navLink = document.querySelectorAll('.nav-li');
 
+function linkAction(){
+    const navMenu = document.getElementById("barss");
+    body.classList.remove('bars-mode');
+}
+navLink.forEach(n => n.addEventListener('click',linkAction));
+</script>
    <script>
    /* function show(){
      const showe = document.getElementById("cart");
@@ -395,4 +403,5 @@ document.addEventListener('click', function(e){
 
    </script>
 </body>
+
 </html>
